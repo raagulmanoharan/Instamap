@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sample/1",
+    "name": "Third Wave Coffee Roasters",
+    "lat": 12.9719,
+    "lng": 77.6412,
+    "amenity": "cafe",
+    "cuisine": ["coffee_shop"],
+    "tags": { "name": "Third Wave Coffee Roasters", "amenity": "cafe", "cuisine": "coffee_shop" }
+  },
+  {
+    "id": "sample/2",
+    "name": "Blue Tokai Coffee Roasters",
+    "lat": 12.9352,
+    "lng": 77.6245,
+    "amenity": "cafe",
+    "cuisine": ["coffee_shop"],
+    "tags": { "name": "Blue Tokai Coffee Roasters", "amenity": "cafe", "cuisine": "coffee_shop" }
+  },
+  {
+    "id": "sample/3",
+    "name": "MTR 1924",
+    "lat": 12.9445,
+    "lng": 77.5781,
+    "amenity": "restaurant",
+    "cuisine": ["south_indian", "udupi"],
+    "tags": { "name": "MTR 1924", "amenity": "restaurant", "cuisine": "south_indian;udupi" }
+  },
+  {
+    "id": "sample/4",
+    "name": "Vidyarthi Bhavan",
+    "lat": 12.9430,
+    "lng": 77.5715,
+    "amenity": "restaurant",
+    "cuisine": ["south_indian"],
+    "tags": { "name": "Vidyarthi Bhavan", "amenity": "restaurant", "cuisine": "south_indian" }
+  },
+  {
+    "id": "sample/5",
+    "name": "CTR (Shri Sagar)",
+    "lat": 13.0049,
+    "lng": 77.5687,
+    "amenity": "restaurant",
+    "cuisine": ["south_indian"],
+    "tags": { "name": "CTR (Shri Sagar)", "amenity": "restaurant", "cuisine": "south_indian" }
+  },
+  {
+    "id": "sample/6",
+    "name": "Cafe Coffee Day",
+    "lat": 12.9784,
+    "lng": 77.6408,
+    "amenity": "cafe",
+    "cuisine": ["coffee_shop"],
+    "tags": { "name": "Cafe Coffee Day", "amenity": "cafe", "cuisine": "coffee_shop" }
+  },
+  {
+    "id": "sample/7",
+    "name": "Iyengar Bakery",
+    "lat": 12.9698,
+    "lng": 77.5985,
+    "amenity": "bakery",
+    "cuisine": ["bakery"],
+    "tags": { "name": "Iyengar Bakery", "amenity": "bakery" }
+  },
+  {
+    "id": "sample/8",
+    "name": "Glen's Bakehouse",
+    "lat": 12.9719,
+    "lng": 77.6394,
+    "amenity": "bakery",
+    "cuisine": ["bakery", "pastry"],
+    "tags": { "name": "Glen's Bakehouse", "amenity": "bakery" }
+  },
+  {
+    "id": "sample/9",
+    "name": "Greenr Cafe",
+    "lat": 12.9756,
+    "lng": 77.6417,
+    "amenity": "cafe",
+    "cuisine": ["vegan", "healthy"],
+    "tags": { "name": "Greenr Cafe", "amenity": "cafe", "cuisine": "vegan;healthy" }
+  },
+  {
+    "id": "sample/10",
+    "name": "Punjab Grill",
+    "lat": 12.9698,
+    "lng": 77.7499,
+    "amenity": "restaurant",
+    "cuisine": ["punjabi", "north_indian"],
+    "tags": { "name": "Punjab Grill", "amenity": "restaurant", "cuisine": "punjabi" }
+  },
+  {
+    "id": "sample/11",
+    "name": "Mainland China",
+    "lat": 12.9719,
+    "lng": 77.6225,
+    "amenity": "restaurant",
+    "cuisine": ["chinese"],
+    "tags": { "name": "Mainland China", "amenity": "restaurant", "cuisine": "chinese" }
+  },
+  {
+    "id": "sample/12",
+    "name": "Subko Specialty Coffee",
+    "lat": 12.9719,
+    "lng": 77.6364,
+    "amenity": "cafe",
+    "cuisine": ["coffee_shop"],
+    "tags": { "name": "Subko Specialty Coffee", "amenity": "cafe", "cuisine": "coffee_shop" }
+  }
+]

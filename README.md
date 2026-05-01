@@ -13,6 +13,8 @@ data/      places.json (gitignored) — produced by ingest
 
 No paid APIs. Data source is OpenStreetMap via the Overpass API. Distance is computed with the Haversine formula. Reddit / Google / Zomato review enrichment is the v2 layer.
 
+> **Heads up:** `data/places.sample.json` is committed so the backend boots out of the box. Those 12 entries are real Bangalore eatery names but their lat/lngs are **approximate** — for accurate coordinates run `npm run fetch` in `ingest/`. Sample rows have IDs like `sample/1`; real OSM rows look like `node/123456789`.
+
 ## Quick start
 
 ```bash

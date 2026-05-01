@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.expo/
+.expo-shared/
+*.log
+.env
+.env.local
+.DS_Store
+ios/
+android/
+web-build/
+data/places.json
+data/*.tmp.json
+# places.sample.json IS committed as a fallback for local dev.

@@ -1,0 +1,21 @@
+{
+  "name": "instamap-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Share an Instagram restaurant reel; get the restaurant, extracted and enriched.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "spike": "node dist/spike.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4"
+  }
+}

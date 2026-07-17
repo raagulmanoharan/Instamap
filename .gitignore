@@ -11,6 +11,10 @@ build/
 .env.*
 !.env.example
 
+# Runtime data (saved list, Instagram cookies) — never commit
+data/*.json
+data/*.txt
+
 # Logs
 *.log
 npm-debug.log*
